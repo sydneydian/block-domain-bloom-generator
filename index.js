@@ -224,9 +224,9 @@ async function main() {
   }
 
   // 创建布隆过滤器
-  // 假设预期域名数量，错误率设为 0.01 (1%)
+  // 假设预期域名数量，错误率设为 0.0001 (0.01%)
   const expectedElements = allDomains.size;
-  const errorRate = 0.01;
+  const errorRate = 0.0001;
 
   console.log(`\n🔧 Creating Bloom Filter (expected: ${expectedElements}, error rate: ${errorRate})...`);
 
